@@ -64,7 +64,7 @@ return {
     },
     config = function()
       local dap = require("dap")
-      local dapui = require("dap-ui")
+      local dapui = require("dapui")
 
       -- Setup Zig debugging (using codelldb)
       dap.adapters.codelldb = {

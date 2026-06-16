@@ -12,8 +12,8 @@ return {
               OrganizeImports = true,
               NewLine = "\n",
               UseTabs = false,
-              TabSize = 4,
-              IndentationSize = 4,
+              TabSize = 2,
+              IndentationSize = 2,
             },
             RoslynExtensionsOptions = {
               EnableAnalyzersSupport = true,
@@ -61,7 +61,7 @@ return {
     "stevearc/conform.nvim",
     opts = {
       formatters_by_ft = {
-        cs = { "csharpier" }, -- Modern C# formatter, or use "omnisharp"
+        cs = { "omnisharp" }, -- Modern C# formatter, or use "omnisharp"
       },
       format_on_save = {
         timeout_ms = 500,
